@@ -1,0 +1,39 @@
+{
+  "_note": "Template. Copy to config/candidate.json and fill in your own details. Items marked verify must be checked against your resume.",
+  "name": "Your Name",
+  "education": "",
+  "current_role": {
+    "title": "",
+    "company": "",
+    "start": "",
+    "verify": true
+  },
+  "past_roles": [],
+  "links": {
+    "website": "",
+    "github": "",
+    "linkedin": ""
+  },
+  "skills": {
+    "items": [],
+    "verified": false,
+    "verify_note": "List only skills you can show evidence for in your resume or projects."
+  },
+  "projects": [],
+  "patents": [],
+  "targets": {
+    "full_time": [
+      "SDE-1",
+      "SWE I",
+      "Backend",
+      "Full Stack",
+      "Frontend",
+      "Graduate/Associate SWE"
+    ],
+    "internship": "Only with PPO or full-time conversion. Under 30% of daily applications."
+  },
+  "limits": {
+    "max_experience_years": 2,
+    "min_ctc_lpa": 15
+  }
+}

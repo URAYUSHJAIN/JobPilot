@@ -1,0 +1,47 @@
+{
+  "_note": "Board slugs verified by fetching the public feed (HTTP 200 with jobs). Run `npm run verify-companies` to re-check. Add more slugs here.",
+  "greenhouse": [
+    "tide",
+    "zscaler",
+    "6sense",
+    "nirmata",
+    "capco",
+    "groww",
+    "razorpaysoftwareprivatelimited",
+    "databricks",
+    "stripe",
+    "druva",
+    "highradius"
+  ],
+  "lever": [
+    "fampay",
+    "Sprinto",
+    "hevodata",
+    "mindtickle",
+    "galepartners",
+    "valgenesis",
+    "weekdayworks",
+    "coupa"
+  ],
+  "names": {
+    "tide": "Tide",
+    "zscaler": "Zscaler",
+    "6sense": "6sense",
+    "nirmata": "Nirmata",
+    "capco": "Capco",
+    "groww": "Groww",
+    "razorpaysoftwareprivatelimited": "Razorpay",
+    "databricks": "Databricks",
+    "stripe": "Stripe",
+    "druva": "Druva",
+    "highradius": "HighRadius",
+    "fampay": "FamPay",
+    "Sprinto": "Sprinto",
+    "hevodata": "Hevo Data",
+    "mindtickle": "Mindtickle",
+    "galepartners": "GALE",
+    "valgenesis": "ValGenesis",
+    "weekdayworks": "Weekday",
+    "coupa": "Coupa"
+  }
+}

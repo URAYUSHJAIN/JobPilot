@@ -1,0 +1,30 @@
+# dependencies and build output
+node_modules
+.next
+.next-e2e
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets and local data
+.env
+.env.local
+.env.*.local
+data/
+!data/.gitkeep
+
+# test output
+test-results
+playwright-report
+
+# editor and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local Claude settings
+.claude/settings.local.json
+
+# Personal data: your profile and answer bank stay on your machine
+config/candidate.json
+config/answers.json
